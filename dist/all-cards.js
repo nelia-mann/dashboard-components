@@ -279,6 +279,9 @@ let t=globalThis,e=t.ShadowRoot&&(void 0===t.ShadyCSS||t.ShadyCSS.nativeShadow)&
 
         --largegalaxy-max-width: 1220px;
         --largegalaxy-max-height: 750px;
+
+        --largegalaxy-v-max-width: 1205px;
+        --largegalaxy-v-max-height: 765px;
     }
 
     .outlined {
@@ -3083,7 +3086,7 @@ let t=globalThis,e=t.ShadowRoot&&(void 0===t.ShadyCSS||t.ShadyCSS.nativeShadow)&
         --sub-info-font-size: var(--normal-font);
         --sub-info-font-weight: 400;
 
-        --panel-height: calc(var(--largegalaxy-max-width) - var(--br-height) - var(--padding));
+        --panel-height: calc(var(--largegalaxy-v-max-height) - var(--br-height) - var(--padding));
         --panel-width: 100%;
         --padding: 15px;
         --t-width: 310px;
@@ -3098,8 +3101,8 @@ let t=globalThis,e=t.ShadowRoot&&(void 0===t.ShadyCSS||t.ShadyCSS.nativeShadow)&
 /* main -- host */
 
         --hc-padding: 0px;
-        --hc-height: var(--largegalaxy-max-width);
-        --hc-width: var(--largegalaxy-max-height);
+        --hc-height: var(--largegalaxy-v-max-height);
+        --hc-width: var(--largegalaxy-v-max-width);
 
 /* main -- button-row */
 

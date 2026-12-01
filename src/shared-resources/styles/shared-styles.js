@@ -27,6 +27,9 @@ export default css`
 
         --largegalaxy-max-width: 1220px;
         --largegalaxy-max-height: 750px;
+
+        --largegalaxy-v-max-width: 1205px;
+        --largegalaxy-v-max-height: 765px;
     }
 
     .outlined {
