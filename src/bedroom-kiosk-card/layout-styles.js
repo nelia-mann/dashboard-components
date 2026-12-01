@@ -9,7 +9,7 @@ export default css`
         --sub-info-font-size: var(--normal-font);
         --sub-info-font-weight: 400;
 
-        --panel-height: calc(var(--smallfire-max-height) - var(--br-height) - var(--padding));
+        --panel-height: calc(var(--largegalaxy-max-width) - var(--br-height) - var(--padding));
         --panel-width: 100%;
         --padding: 15px;
         --t-width: 310px;
@@ -24,8 +24,8 @@ export default css`
 /* main -- host */
 
         --hc-padding: 0px;
-        --hc-height: var(--smallfire-max-height);
-        --hc-width: var(--smallfire-max-width);
+        --hc-height: var(--largegalaxy-max-width);
+        --hc-width: var(--largegalaxy-max-height);
 
 /* main -- button-row */
 
