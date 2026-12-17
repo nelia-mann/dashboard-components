@@ -66,18 +66,18 @@ export default css`
 
 /* floor-panel -- host */
 
-        --fp-width: 100%;
+        --fp-width: var(--hc-width);
         --fp-height: calc(var(--hc-height) - var(--br-height) - var(--padding));
 
 /* floor-panel -- special-panel */
 
-        --fpsp-width: calc(var(--fp-width) - var(--alp-width));
+        --fpsp-width: calc(var(--fp-width) - var(--alp-width));        
 
 /************************************ area-list-panel *****************************************************************/ 
 
 /* area-list-panel -- host */
 
-        --alp-height: 100%;
+        --alp-height: var(--fp-height);
         --alp-width: calc(2 * var(--ap-width) + 2 * var(--padding));
 
 /*************************************** area-panel *******************************************************************/
@@ -120,7 +120,7 @@ export default css`
 
 /* light-group-control -- host */
 
-        --lg-width: calc(var--fpsp-width) - 2 * var(--padding));
+        --lg-width: calc(var(--fpsp-width) - 2 * var(--padding));
         --lg-padding: var(--padding);
         --lg-padding-bottom: 0px;
         --lg-margin-top: var(--padding);

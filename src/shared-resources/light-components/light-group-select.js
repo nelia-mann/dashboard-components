@@ -86,8 +86,10 @@ export class LightGroupSelect extends HaLightingComponent {
     }
 
     lights() {
-        const memberIds = Object.keys(this.getGroup());
-        return repeat(memberIds, (memberId) => memberId, (memberId) => this.innerLight(memberId))
+        if (this.getGroup()) {
+            const memberIds = Object.keys(this.getGroup());
+            return repeat(memberIds, (memberId) => memberId, (memberId) => this.innerLight(memberId))
+        }
     }
 
     render() {

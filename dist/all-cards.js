@@ -65,18 +65,18 @@ let t=globalThis,e=t.ShadowRoot&&(void 0===t.ShadyCSS||t.ShadyCSS.nativeShadow)&
 
 /* floor-panel -- host */
 
-        --fp-width: 100%;
+        --fp-width: var(--hc-width);
         --fp-height: calc(var(--hc-height) - var(--br-height) - var(--padding));
 
 /* floor-panel -- special-panel */
 
-        --fpsp-width: calc(var(--fp-width) - var(--alp-width));
+        --fpsp-width: calc(var(--fp-width) - var(--alp-width));        
 
 /************************************ area-list-panel *****************************************************************/ 
 
 /* area-list-panel -- host */
 
-        --alp-height: 100%;
+        --alp-height: var(--fp-height);
         --alp-width: calc(2 * var(--ap-width) + 2 * var(--padding));
 
 /*************************************** area-panel *******************************************************************/
@@ -119,7 +119,7 @@ let t=globalThis,e=t.ShadowRoot&&(void 0===t.ShadyCSS||t.ShadyCSS.nativeShadow)&
 
 /* light-group-control -- host */
 
-        --lg-width: calc(var--fpsp-width) - 2 * var(--padding));
+        --lg-width: calc(var(--fpsp-width) - 2 * var(--padding));
         --lg-padding: var(--padding);
         --lg-padding-bottom: 0px;
         --lg-margin-top: var(--padding);
@@ -775,7 +775,7 @@ let t=globalThis,e=t.ShadowRoot&&(void 0===t.ShadyCSS||t.ShadyCSS.nativeShadow)&
                 </div>
                 ${this.getName(t)}
             </div>
-        `}lights(){return tC(Object.keys(this.getGroup()),t=>t,t=>this.innerLight(t))}render(){if(this.isInitialized())return N`
+        `}lights(){if(this.getGroup())return tC(Object.keys(this.getGroup()),t=>t,t=>this.innerLight(t))}render(){if(this.isInitialized())return N`
                 <div class="top-row">
                     ${this.innerLight(this.getMainId())}
                     ${this.lightControlSelect()}
@@ -3089,7 +3089,7 @@ let t=globalThis,e=t.ShadowRoot&&(void 0===t.ShadyCSS||t.ShadyCSS.nativeShadow)&
         --panel-height: calc(var(--largegalaxy-v-max-height) - var(--br-height) - var(--padding));
         --panel-width: 100%;
         --padding: 15px;
-        --t-width: 310px;
+        --t-width: 430px;
         --b-outline-offset: -3px;
         --button-width: 180px;
      
@@ -3328,7 +3328,7 @@ let t=globalThis,e=t.ShadowRoot&&(void 0===t.ShadyCSS||t.ShadyCSS.nativeShadow)&
 /* mode-controls -- host */
 
         --mc-width: 100%;
-        --mc-height: 40px;
+        --mc-height: 50px;
         --mc-margin-top: var(--padding);
 
 /* mode-controls -- button */
@@ -3395,12 +3395,12 @@ let t=globalThis,e=t.ShadowRoot&&(void 0===t.ShadyCSS||t.ShadyCSS.nativeShadow)&
 
 /* adjust-buttons -- host */
 
-        --ab-width: 110px;
-        --ab-margin-top: -40px;
+        --ab-width: 130px;
+        --ab-margin-top: -60px;
 
 /* adjust-buttons -- circle */
 
-        --abc-size: 40px;
+        --abc-size: 50px;
 
 /* adjust-buttons -- ha-svg-icon */
 
@@ -3446,8 +3446,8 @@ let t=globalThis,e=t.ShadowRoot&&(void 0===t.ShadyCSS||t.ShadyCSS.nativeShadow)&
 
 /* aux-mode-controls -- button */        
 
-        --auxmcb-width: var(--mc-button-width);
-        --auxmcb-height: var(--mc-button-height);
+        --auxmcb-width: var(--mcb-width);
+        --auxmcb-height: var(--mcb-height);
         --auxmcb-outline-offset: var(--b-outline-offset);
 
 /* aux-mode-controls -- bigbutton */
@@ -3470,7 +3470,7 @@ let t=globalThis,e=t.ShadowRoot&&(void 0===t.ShadyCSS||t.ShadyCSS.nativeShadow)&
 
 /* offset-slider -- host */
 
-        --os-width: 75px;
+        --os-width: 90px;
         --os-padding: var(--padding);
         --os-padding-top: 0px;
         --os-height: 100%; /* set by height of aux-panel main */
@@ -3551,7 +3551,7 @@ let t=globalThis,e=t.ShadowRoot&&(void 0===t.ShadyCSS||t.ShadyCSS.nativeShadow)&
         :host {
             display: flex;
             flex-flow: column nowrap;
-            justify-content: space-between;
+            justify-content: space-around;
             align-items: center;
             height: var(--c-height, 485px);
             width: var(--c-width, 900px);
@@ -3614,7 +3614,7 @@ let t=globalThis,e=t.ShadowRoot&&(void 0===t.ShadyCSS||t.ShadyCSS.nativeShadow)&
             height: var(--br-height, 50px);
         }
         
-    `];getCardSize(){return 15}getGridOptions(){return{rows:15,columns:36,min_rows:15,max_rows:15}}}var e3=a`
+    `];getCardSize(){return 15}getGridOptions(){return{rows:20,columns:36,min_rows:15,max_rows:20}}}var e3=a`
 
     :host {
 

@@ -77,12 +77,11 @@ export class ClimateBedroomPanel extends HaClimateComponent {
         :host {
             display: flex;
             flex-flow: column nowrap;
-            justify-content: space-between;
+            justify-content: space-around;
             align-items: center;
             height: var(--c-height, 485px);
             width: var(--c-width, 900px);
         }`
-
     ];
 
 }

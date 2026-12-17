@@ -12,7 +12,7 @@ export default css`
         --panel-height: calc(var(--largegalaxy-v-max-height) - var(--br-height) - var(--padding));
         --panel-width: 100%;
         --padding: 15px;
-        --t-width: 310px;
+        --t-width: 430px;
         --b-outline-offset: -3px;
         --button-width: 180px;
      
@@ -251,7 +251,7 @@ export default css`
 /* mode-controls -- host */
 
         --mc-width: 100%;
-        --mc-height: 40px;
+        --mc-height: 50px;
         --mc-margin-top: var(--padding);
 
 /* mode-controls -- button */
@@ -318,12 +318,12 @@ export default css`
 
 /* adjust-buttons -- host */
 
-        --ab-width: 110px;
-        --ab-margin-top: -40px;
+        --ab-width: 130px;
+        --ab-margin-top: -60px;
 
 /* adjust-buttons -- circle */
 
-        --abc-size: 40px;
+        --abc-size: 50px;
 
 /* adjust-buttons -- ha-svg-icon */
 
@@ -369,8 +369,8 @@ export default css`
 
 /* aux-mode-controls -- button */        
 
-        --auxmcb-width: var(--mc-button-width);
-        --auxmcb-height: var(--mc-button-height);
+        --auxmcb-width: var(--mcb-width);
+        --auxmcb-height: var(--mcb-height);
         --auxmcb-outline-offset: var(--b-outline-offset);
 
 /* aux-mode-controls -- bigbutton */
@@ -393,7 +393,7 @@ export default css`
 
 /* offset-slider -- host */
 
-        --os-width: 75px;
+        --os-width: 90px;
         --os-padding: var(--padding);
         --os-padding-top: 0px;
         --os-height: 100%; /* set by height of aux-panel main */

@@ -262,10 +262,10 @@ export class BedroomKioskCard extends HaMainComponent {
 
     getGridOptions() {
         return {
-            rows: 15,
+            rows: 20,
             columns: 36,
             min_rows: 15,
-            max_rows: 15
+            max_rows: 20
         }
     }
 
