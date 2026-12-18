@@ -25,6 +25,8 @@ export {
     mdiSkipBackward as previous,
     mdiAudioInputStereoMinijack as lineIn,
     mdiTelevisionClassic as tv,
+    mdiFireplace as flame,
+    mdiLedStripVariant as coals,
 
 
 } from '@mdi/js';

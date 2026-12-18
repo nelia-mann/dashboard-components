@@ -430,6 +430,7 @@ export default css`
 
         --mauxpm-height: calc(var(--mauxp-height) - var(--mauxph-height) - var(--mpadding));
         --mauxpm-width: 100%; /* references host width */
+        --mauxpm-gap: var(--mpadding);
 
 /* aux-thermostat-panel -- thermostat */
 
@@ -443,7 +444,7 @@ export default css`
 
 /* aux-mode-controls -- host */
 
-        --mauxmc-width: calc(var(--mauxmcbb-width) + 2 * var(--mpadding));
+        --mauxmc-width: calc(var(--mauxmcbb-width));
         --mauxmc-height: var(--mt-width);
         --mauxmc-flex-flow: column nowrap;
         --mauxmc-justify-content: space-between;
@@ -470,6 +471,27 @@ export default css`
 /* aux-mode-controls -- center */
 
         --mauxmcc-margin-left: -6px;
+
+
+/************************************* fireplace-display **************************************************************/
+
+/* fireplace-display -- host */
+
+        --fd-gap: var(--mpadding);
+        --fd-padding: var(--mpadding);
+        --fd-padding-top: 0px;
+
+/* fireplace-display -- heading */
+        --fdh-font-size: var(--normal-font);
+        --fdh-font-weight: 500;
+        --fdh-margin-bottom: calc(-1 * var(--mpadding));
+
+/* fireplace-display -- flame */
+        --fdf-padding: 5px;
+        --fdf-mdc-icon-size: 100px;
+
+/* fireplace-display -- coals */
+        --fdc-mdc-icon-size: 30px;
 
 /************************** thermostat (in basement panel) ************************************************************/
 

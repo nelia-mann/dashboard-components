@@ -13,7 +13,9 @@ function getAuxClimateKeys() {
         "tie",
         "thermostat",
         "hygrostat",
-        "safe_mode"
+        "safe_mode",
+        "coals",
+        'flame'
     ]
 }
 

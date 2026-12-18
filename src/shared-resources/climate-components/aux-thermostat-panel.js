@@ -4,6 +4,7 @@ import sharedStyles from '../styles/shared-styles.js';
 import './thermostat-panel.js';
 import './aux-mode-controls.js';
 import './offset-slider.js';
+import './fireplace-display.js';
 
 export class AuxThermostatPanel extends HaClimateComponent {
 
@@ -20,6 +21,17 @@ export class AuxThermostatPanel extends HaClimateComponent {
         entityIds.add(this.getEntityId('tie_main'));
         if (this.getStructure().tie) {
             entityIds = entityIds.add(this.getEntityId('tie'));
+        }
+        return entityIds;
+    }
+
+    getFireplaceDisplayEIs() {
+        let entityIds = new Set();
+        if (this.getStructure().flame) {
+            entityIds.add(this.getEntityId('flame'))
+        }
+        if (this.getStructure().coals) {
+            entityIds.add(this.getEntityId('coals'))
         }
         return entityIds;
     }
@@ -52,6 +64,19 @@ export class AuxThermostatPanel extends HaClimateComponent {
     }
 
 /********************************************** html logic ************************************************************/
+
+    display() {
+        if (this.getFireplaceDisplayEIs().size !== 0) {
+            return html`<fireplace-display-panel
+                    class = "outlined"
+                    .changedEntityIds = ${this.getCEIs()}
+                    .states = ${this.getStates()}
+                    .entityIds = ${this.getFireplaceDisplayEIs()}
+                    .structure=${this.getStructure()}
+                    .callService = ${this.callService}
+            />`;
+        }
+    }
 
     thermostat() {
         return html`<thermostat-panel
@@ -101,6 +126,7 @@ export class AuxThermostatPanel extends HaClimateComponent {
                         ${this.modeControls()}
                     </div>
                     ${this.offsetSlider()}
+                    ${this.display()}
                 </div>
 
                 `
@@ -112,7 +138,6 @@ export class AuxThermostatPanel extends HaClimateComponent {
     static styles = [sharedStyles, css`
 
         :host {
-            width: var(--auxp-width, 350px);
             height: var(--auxp-height, 100%);
             padding: var(--auxp-padding, 15px);
             padding-top: var(--auxp-padding-top, 0px);
@@ -137,9 +162,10 @@ export class AuxThermostatPanel extends HaClimateComponent {
             display: flex;
             flex-flow: row nowrap;
             justify-content: space-between;
-            align-items: flex-end;
+            align-items: center;
             height: var(--auxpm-height, 430px);
             width: var(--auxpm-width);
+            gap: var(--auxpm-gap, 15px);
         }
 
         .thermostat {

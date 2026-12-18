@@ -186,6 +186,7 @@ export default css`
 
         --auxpm-height: calc(var(--auxp-height) - var(--auxph-height) - var(--padding));
         --auxpm-width: 100%;
+        --auxpm-gap: var(--mpadding);
 
 /* aux-thermostat-panel -- thermostat */
 
@@ -257,6 +258,26 @@ export default css`
         --oss-text-width: 45px;
         --oss-level-offset: 10%;
         --oss-level-height: 2%;
+
+/************************************* fireplace-display **************************************************************/
+
+/* fireplace-display -- host */
+
+        --fd-gap: var(--mpadding);
+        --fd-padding: var(--mpadding);
+        --fd-padding-top: 0px;
+
+/* fireplace-display -- heading */
+        --fdh-font-size: var(--normal-font);
+        --fdh-font-weight: 500;
+        --fdh-margin-bottom: calc(-1 * var(--mpadding));
+
+/* fireplace-display -- flame */
+        --fdf-padding: 5px;
+        --fdf-mdc-icon-size: 100px;
+
+/* fireplace-display -- coals */
+        --fdc-mdc-icon-size: 30px;
 
 /************************************* aux-basement-panel *************************************************************/
 

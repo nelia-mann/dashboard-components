@@ -68,6 +68,7 @@ export class ClimateCard extends HaMainComponent {
             }
         })
         this.setRegion(first);
+        this.setRegion('office');
     }
 
 /*********************************** floor selection structure ********************************************************/

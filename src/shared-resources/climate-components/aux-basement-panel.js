@@ -144,6 +144,7 @@ export class AuxBasementPanel extends HaClimateComponent {
 
             --auxpm-height: var(--mauxpm-height);
             --auxpm-width: var(--mauxpm-width);
+            --auxpm-gap: var(--mauxpm-gap);
 
 /* aux-thermostat-panel -- thermostat */ 
 
